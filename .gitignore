@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE and OS
+.vscode/
+.DS_Store
+
+# Generated data and models
+data/raw/
+artifacts/
+*.pkl
+*.joblib
